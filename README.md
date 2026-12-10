@@ -98,6 +98,7 @@ Solving problems consistently to build strong fundamentals.
 | [1631-path-with-minimum-effort](https://github.com/shivam9421/DSA-solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/shivam9421/DSA-solutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shivam9421/DSA-solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/shivam9421/DSA-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivam9421/DSA-solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shivam9421/DSA-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -118,6 +119,7 @@ Solving problems consistently to build strong fundamentals.
 | [0904-fruit-into-baskets](https://github.com/shivam9421/DSA-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/shivam9421/DSA-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1048-longest-string-chain](https://github.com/shivam9421/DSA-solutions/tree/main/1048-longest-string-chain/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/shivam9421/DSA-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivam9421/DSA-solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shivam9421/DSA-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -486,6 +488,7 @@ Solving problems consistently to build strong fundamentals.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0059-spiral-matrix-ii](https://github.com/shivam9421/DSA-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/shivam9421/DSA-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
