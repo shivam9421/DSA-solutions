@@ -153,6 +153,7 @@ Solving problems consistently to build strong fundamentals.
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shivam9421/DSA-solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/shivam9421/DSA-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -419,6 +420,7 @@ Solving problems consistently to build strong fundamentals.
 | [0455-assign-cookies](https://github.com/shivam9421/DSA-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0647-palindromic-substrings](https://github.com/shivam9421/DSA-solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [1048-longest-string-chain](https://github.com/shivam9421/DSA-solutions/tree/main/1048-longest-string-chain/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
