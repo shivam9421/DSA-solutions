@@ -98,6 +98,7 @@ Solving problems consistently to build strong fundamentals.
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/shivam9421/DSA-solutions/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/shivam9421/DSA-solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/shivam9421/DSA-solutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shivam9421/DSA-solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shivam9421/DSA-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -159,6 +160,7 @@ Solving problems consistently to build strong fundamentals.
 | [0904-fruit-into-baskets](https://github.com/shivam9421/DSA-solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/shivam9421/DSA-solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shivam9421/DSA-solutions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivam9421/DSA-solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shivam9421/DSA-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/shivam9421/DSA-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -172,12 +174,14 @@ Solving problems consistently to build strong fundamentals.
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/shivam9421/DSA-solutions/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/shivam9421/DSA-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/shivam9421/DSA-solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/shivam9421/DSA-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/shivam9421/DSA-solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shivam9421/DSA-solutions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -331,6 +335,7 @@ Solving problems consistently to build strong fundamentals.
 | [1048-longest-string-chain](https://github.com/shivam9421/DSA-solutions/tree/main/1048-longest-string-chain/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivam9421/DSA-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/shivam9421/DSA-solutions/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shivam9421/DSA-solutions/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -424,6 +429,7 @@ Solving problems consistently to build strong fundamentals.
 | [0134-gas-station](https://github.com/shivam9421/DSA-solutions/tree/main/0134-gas-station/) | Medium |
 | [0455-assign-cookies](https://github.com/shivam9421/DSA-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/shivam9421/DSA-solutions/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/shivam9421/DSA-solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
