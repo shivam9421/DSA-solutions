@@ -150,6 +150,7 @@ Solving problems consistently to build strong fundamentals.
 | [1092-shortest-common-supersequence](https://github.com/shivam9421/DSA-solutions/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/shivam9421/DSA-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/shivam9421/DSA-solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
+| [1844-replace-all-digits-with-characters](https://github.com/shivam9421/DSA-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shivam9421/DSA-solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/shivam9421/DSA-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/shivam9421/DSA-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
